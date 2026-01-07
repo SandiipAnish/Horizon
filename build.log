@@ -1,0 +1,32 @@
+
+> app@0.1.0 build
+> next build
+
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\Sandiipanish P\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\Sandiipanish P\OneDrive\Desktop\bharath\Horizon\Horizon\package-lock.json
+
+▲ Next.js 16.1.1 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+(node:24816) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Compiled successfully in 9.9s
+  Running TypeScript ...
+Failed to compile.
+
+./components/auth/EmailOTPVerification.tsx:119:13
+Type error: Type 'number[]' is not assignable to type 'TweenValue | undefined'.
+
+[0m [90m 117 |[39m         [36mif[39m (otpContainerRef[33m.[39mcurrent) {
+ [90m 118 |[39m           gsap[33m.[39mto(otpContainerRef[33m.[39mcurrent[33m,[39m {
+[31m[1m>[22m[39m[90m 119 |[39m             x[33m:[39m [[33m-[39m[35m10[39m[33m,[39m [35m10[39m[33m,[39m [33m-[39m[35m10[39m[33m,[39m [35m10[39m[33m,[39m [35m0[39m][33m,[39m
+ [90m     |[39m             [31m[1m^[22m[39m
+ [90m 120 |[39m             duration[33m:[39m [35m0.5[39m[33m,[39m
+ [90m 121 |[39m             ease[33m:[39m [32m"power2.out"[39m
+ [90m 122 |[39m           })[0m
+Next.js build worker exited with code: 1 and signal: null

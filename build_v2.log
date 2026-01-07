@@ -1,0 +1,35 @@
+
+> app@0.1.0 build
+> next build
+
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\Sandiipanish P\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\Sandiipanish P\OneDrive\Desktop\bharath\Horizon\Horizon\package-lock.json
+
+▲ Next.js 16.1.1 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+(node:19364) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Compiled successfully in 9.6s
+  Running TypeScript ...
+Failed to compile.
+
+./components/auth/EmailOTPVerification.tsx:190:19
+Type error: Type '(el: HTMLInputElement | null) => HTMLInputElement | null' is not assignable to type 'Ref<HTMLInputElement> | undefined'.
+  Type '(el: HTMLInputElement | null) => HTMLInputElement | null' is not assignable to type '(instance: HTMLInputElement | null) => void | (() => VoidOrUndefinedOnly)'.
+    Type 'HTMLInputElement | null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+      Type 'null' is not assignable to type 'void | (() => VoidOrUndefinedOnly)'.
+
+[0m [90m 188 |[39m                 [33m<[39m[33mInput[39m
+ [90m 189 |[39m                   key[33m=[39m{index}
+[31m[1m>[22m[39m[90m 190 |[39m                   ref[33m=[39m{(el) [33m=>[39m (inputRefs[33m.[39mcurrent[index] [33m=[39m el)}
+ [90m     |[39m                   [31m[1m^[22m[39m
+ [90m 191 |[39m                   type[33m=[39m[32m"text"[39m
+ [90m 192 |[39m                   inputMode[33m=[39m[32m"numeric"[39m
+ [90m 193 |[39m                   maxLength[33m=[39m{[35m1[39m}[0m
+Next.js build worker exited with code: 1 and signal: null

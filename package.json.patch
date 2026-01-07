@@ -1,0 +1,6 @@
+{
+  "resolutions": {
+    "eslint": "^8.57.1",
+    "eslint-config-next": "16.0.4"
+  }
+}

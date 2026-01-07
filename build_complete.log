@@ -1,0 +1,33 @@
+
+> app@0.1.0 build
+> next build
+
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\Sandiipanish P\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\Sandiipanish P\OneDrive\Desktop\bharath\Horizon\Horizon\package-lock.json
+
+▲ Next.js 16.1.1 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+(node:23096) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Compiled successfully in 9.2s
+  Running TypeScript ...
+Failed to compile.
+
+./components/common/CustomInput.tsx:20:13
+Type error: Type '{ control: Control<{ email: string; password: string; firstName?: string | undefined; lastName?: string | undefined; address1?: string | undefined; state?: string | undefined; postalCode?: string | undefined; dateOfBirth?: string | undefined; ssn?: string | undefined; }>; name: "email" | ... 7 more ... | "ssn"; rend...' is not assignable to type 'IntrinsicAttributes & HTMLAttributes<HTMLDivElement> & RefAttributes<HTMLDivElement>'.
+  Property 'control' does not exist on type 'IntrinsicAttributes & HTMLAttributes<HTMLDivElement> & RefAttributes<HTMLDivElement>'.
+
+[0m [90m 18 |[39m     [36mreturn[39m (
+ [90m 19 |[39m         [33m<[39m[33mFormField[39m
+[31m[1m>[22m[39m[90m 20 |[39m             control[33m=[39m{control}
+ [90m    |[39m             [31m[1m^[22m[39m
+ [90m 21 |[39m             name[33m=[39m{name}
+ [90m 22 |[39m             render[33m=[39m{({ field }) [33m=>[39m (
+ [90m 23 |[39m                 [33m<[39m[33mdiv[39m className[33m=[39m[32m"form-item"[39m[33m>[39m[0m
+Next.js build worker exited with code: 1 and signal: null

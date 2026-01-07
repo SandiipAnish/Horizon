@@ -1,0 +1,32 @@
+
+> app@0.1.0 build
+> next build
+
+⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\Sandiipanish P\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\Sandiipanish P\OneDrive\Desktop\bharath\Horizon\Horizon\package-lock.json
+
+▲ Next.js 16.1.1 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+(node:20568) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Compiled successfully in 12.2s
+  Running TypeScript ...
+Failed to compile.
+
+./components/group/SignInForm.tsx:18:63
+Type error: Type 'string' is not assignable to type '"email" | "password" | "firstName" | "lastName" | "address1" | "state" | "postalCode" | "dateOfBirth" | "ssn"'.
+
+[0m [90m 16 |[39m         [33m<[39m[33mdiv[39m[33m>[39m
+ [90m 17 |[39m             {[33mSignInInputs[39m[33m.[39mmap((input) [33m=>[39m (
+[31m[1m>[22m[39m[90m 18 |[39m                 [33m<[39m[33mCustomInput[39m key[33m=[39m{input[33m.[39mid} control[33m=[39m{control} name[33m=[39m{input[33m.[39mname} label[33m=[39m{input[33m.[39mlabel} placeholder[33m=[39m{input[33m.[39mplaceholder} type[33m=[39m{input[33m.[39mtype} [33m/[39m[33m>[39m
+ [90m    |[39m                                                               [31m[1m^[22m[39m
+ [90m 19 |[39m             ))}
+ [90m 20 |[39m         [33m<[39m[33m/[39m[33mdiv[39m[33m>[39m
+ [90m 21 |[39m     )[0m
+Next.js build worker exited with code: 1 and signal: null
